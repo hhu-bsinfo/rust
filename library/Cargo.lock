@@ -65,6 +65,16 @@ dependencies = [
 ]
 
 [[package]]
+name = "concurrent"
+version = "0.1.0"
+dependencies = [
+ "compiler_builtins",
+ "rustc-std-workspace-alloc",
+ "rustc-std-workspace-core",
+ "syscall",
+]
+
+[[package]]
 name = "core"
 version = "0.0.0"
 
@@ -261,6 +271,18 @@ dependencies = [
 ]
 
 [[package]]
+name = "runtime"
+version = "0.1.0"
+dependencies = [
+ "cfg-if",
+ "compiler_builtins",
+ "concurrent",
+ "rustc-std-workspace-alloc",
+ "rustc-std-workspace-core",
+ "syscall",
+]
+
+[[package]]
 name = "rustc-demangle"
 version = "0.1.25"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -328,6 +350,7 @@ dependencies = [
  "r-efi-alloc",
  "rand",
  "rand_xorshift",
+ "runtime",
  "rustc-demangle",
  "std_detect",
  "unwind",
@@ -341,6 +364,15 @@ version = "0.1.5"
 dependencies = [
  "cfg-if",
  "libc",
+ "rustc-std-workspace-alloc",
+ "rustc-std-workspace-core",
+]
+
+[[package]]
+name = "syscall"
+version = "0.1.0"
+dependencies = [
+ "compiler_builtins",
  "rustc-std-workspace-alloc",
  "rustc-std-workspace-core",
 ]
