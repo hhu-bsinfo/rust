@@ -336,6 +336,7 @@ dependencies = [
  "alloc",
  "cfg-if",
  "compiler_builtins",
+ "concurrent",
  "core",
  "dlmalloc",
  "fortanix-sgx-abi",
